@@ -1,4 +1,5 @@
 - [소개 페이지](https://github.com/ToyVallet/.github/wiki/%EC%86%8C%EA%B0%9C%ED%8E%98%EC%9D%B4%EC%A7%80)
-- [팀 주소록](https://github.com/ToyVallet/.github/wiki/%ED%8C%80-%EC%A3%BC%EC%86%8C%EB%A1%9D)
-- [협업 도구](https://github.com/ToyVallet/.github/wiki/%ED%98%91%EC%97%85-%EB%8F%84%EA%B5%AC)
-- [회의](https://github.com/ToyVallet/.github/wiki/%ED%9A%8C%EC%9D%98)
+- 프로젝트
+  - [팀 주소록](https://github.com/ToyVallet/.github/wiki/%ED%8C%80-%EC%A3%BC%EC%86%8C%EB%A1%9D)
+  - [협업 도구](https://github.com/ToyVallet/.github/wiki/%ED%98%91%EC%97%85-%EB%8F%84%EA%B5%AC)
+  - [회의](https://github.com/ToyVallet/.github/wiki/%ED%9A%8C%EC%9D%98)
